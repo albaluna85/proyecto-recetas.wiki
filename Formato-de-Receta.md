@@ -1,6 +1,6 @@
 #Formato de Receta
 
-##Titulo de la Receta
+##Formato de la Receta
 
 *Ingrediente 1
 *Ingrediente 2
