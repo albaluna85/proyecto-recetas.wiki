@@ -5,5 +5,5 @@ Welcome to the proyecto-recetas wiki!
 
 1. Haz un fork del repositorio
 2. Crea una rama con el nombre de la receta
-3. añade tu receta en formato markdown (Consulta el [formato de receta](formato de receta))
+3. añade tu receta en formato markdown [Formato de Receta](Formato de Receta)).
 4. haz un pull request
