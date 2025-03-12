@@ -7,6 +7,6 @@
 *Ingrediente 3
 
 **Preparación**
-1. 1. Paso 1
-1. 1. Paso 2
-1. 1. Paso 3
+1. Paso 1
+1. Paso 2
+1. Paso 3
